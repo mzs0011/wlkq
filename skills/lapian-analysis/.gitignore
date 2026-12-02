@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 拉片产物
+*_lapian/
+frames/
+contact-*.jpg
+*.srt
+*.cuts.json
+
+# 素材
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.m4a
+
+.DS_Store
+Thumbs.db
